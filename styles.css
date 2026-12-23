@@ -1,0 +1,445 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f4f1ea;
+  --bg-elevated: #fffdf8;
+  --bg-muted: #ebe6db;
+  --ink: #1b1c1f;
+  --ink-soft: #4d5158;
+  --line: #d8d1c4;
+  --accent: #0f6f66;
+  --accent-ink: #ffffff;
+  --focus: #0b57d0;
+  --new: #9a3412;
+  --new-bg: #ffedd5;
+  --shadow: 0 10px 30px rgba(27, 28, 31, 0.06);
+  --radius: 16px;
+  --chip-build: #1d4ed8;
+  --chip-bot: #6d28d9;
+  --chip-grok: #0f766e;
+  --header-glow: radial-gradient(circle at top left, rgba(15, 111, 102, 0.12), transparent 42%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101114;
+    --bg-elevated: #181a1f;
+    --bg-muted: #22252c;
+    --ink: #f3f1ea;
+    --ink-soft: #b7b3a8;
+    --line: #32363f;
+    --accent: #7dd3c7;
+    --accent-ink: #10211e;
+    --focus: #8ab4ff;
+    --new: #fdba74;
+    --new-bg: #3b2416;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    --chip-build: #93c5fd;
+    --chip-bot: #c4b5fd;
+    --chip-grok: #5eead4;
+    --header-glow: radial-gradient(circle at top left, rgba(125, 211, 199, 0.12), transparent 46%);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--header-glow), var(--bg);
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 10;
+  padding: 0.5rem 0.8rem;
+  background: var(--ink);
+  color: var(--bg);
+  border-radius: 8px;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.wrap {
+  width: min(760px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.site-header {
+  padding: 2rem 0 1.25rem;
+}
+
+.header-inner {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.brand-mark {
+  flex: none;
+  border-radius: 10px;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+h1 {
+  margin: 0.1rem 0 0;
+  font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 2.45rem);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.tagline,
+.credit-line,
+.status-line,
+.result-count,
+.site-footer p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.credit-line strong {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.status-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.7rem;
+  align-items: baseline;
+}
+
+.status-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+#last-checked {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.demo-banner,
+.visit-banner {
+  margin: 0 0 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg-elevated);
+}
+
+.demo-banner {
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
+}
+
+.toolbar {
+  display: grid;
+  gap: 1rem;
+  margin: 0.5rem 0 1rem;
+  padding: 1rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.search-field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.search-field label,
+.chips legend {
+  font-size: 0.92rem;
+  font-weight: 650;
+}
+
+.search-field input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+
+.chips {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.chips legend {
+  padding: 0;
+  margin-bottom: 0.5rem;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  min-height: 2.5rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.chip[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.result-count {
+  min-height: 1.4em;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.timeline {
+  display: grid;
+  gap: 1.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.day-group {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.day-heading {
+  margin: 0;
+  font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: 1.25rem;
+}
+
+.day-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1rem;
+  border-left: 2px solid var(--line);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.item {
+  position: relative;
+  padding: 1rem 1rem 1rem 1.1rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.item::before {
+  content: "";
+  position: absolute;
+  left: -1.38rem;
+  top: 1.25rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--bg);
+}
+
+.item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+  margin-bottom: 0.45rem;
+}
+
+.product {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.6rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: var(--bg-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.product[data-product="Grok Build"] {
+  color: #1e3a8a;
+  background: #dbeafe;
+}
+
+.product[data-product="Grok Bot"] {
+  color: #5b21b6;
+  background: #ede9fe;
+}
+
+.product[data-product="Grok"] {
+  color: #115e59;
+  background: #ccfbf1;
+}
+
+@media (prefers-color-scheme: dark) {
+  .product[data-product="Grok Build"] {
+    color: #dbeafe;
+    background: #1e3a8a;
+  }
+
+  .product[data-product="Grok Bot"] {
+    color: #ede9fe;
+    background: #5b21b6;
+  }
+
+  .product[data-product="Grok"] {
+    color: #ccfbf1;
+    background: #115e59;
+  }
+}
+
+.new-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.6rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: var(--new-bg);
+  color: var(--new);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.item h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+
+.item p {
+  margin: 0 0 0.7rem;
+}
+
+.source-link {
+  font-weight: 650;
+}
+
+.empty-state,
+.error-state {
+  margin: 0 0 2.5rem;
+  padding: 2rem 1.25rem;
+  text-align: center;
+  background: var(--bg-elevated);
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+}
+
+.empty-state h2,
+.error-state h2 {
+  margin: 0 0 0.5rem;
+  font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}
+
+.empty-state p,
+.error-state p {
+  margin: 0 auto;
+  max-width: 36rem;
+  color: var(--ink-soft);
+}
+
+.site-footer {
+  padding: 1.25rem 0 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.site-footer a {
+  font-weight: 650;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 1rem;
+  }
+
+  .site-header {
+    padding-top: 1.4rem;
+  }
+
+  .wrap {
+    width: min(760px, calc(100% - 1.25rem));
+  }
+
+  .day-list {
+    padding-left: 0.85rem;
+  }
+
+  .item::before {
+    left: -1.22rem;
+  }
+}

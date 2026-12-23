@@ -49,7 +49,11 @@ Follow-up prompts will be added as the build goes on, including any first attemp
 ## Try it
 
 - Live app: coming soon
-- Running it locally: coming soon, once the app has been exported to this repo
+- Running it locally:
+  1. Clone this repository and open a terminal in the repository root.
+  2. Start a local server, for example `python3 -m http.server 8000`.
+  3. Open [http://localhost:8000](http://localhost:8000) in a browser.
+  4. To preview sample data, open [http://localhost:8000/?demo=1](http://localhost:8000/?demo=1). Sample items live in `data/demo-changes.json` and are used only in demo mode.
 
 ## Limitations
 

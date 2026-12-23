@@ -1,6 +1,8 @@
 # Data
 
-`changes.json` is a JSON array of change items, newest additions last. It starts empty (`[]`) and is planned to be filled and updated by the daily Grok Bot routine described in [prompts/grok-bot-routine.md](../prompts/grok-bot-routine.md).
+`changes.json` is a JSON array of change items, newest additions last. It starts empty (`[]`) and is planned to be filled and updated by the daily Grok Bot routine described in [prompts/grok-bot-routine.md](../prompts/grok-bot-routine.md). The routine also writes `status.json` as `{"last_checked": <IST timestamp>, "items_added": n}`.
+
+Sample data for the web app lives in `demo-changes.json` and `demo-status.json`. Those files are used only when the page is opened with `?demo=1`. Do not copy sample items into `changes.json` or `status.json`.
 
 ## Item schema
 

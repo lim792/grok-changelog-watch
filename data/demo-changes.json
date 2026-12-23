@@ -1,0 +1,57 @@
+[
+  {
+    "date": "2026-12-18",
+    "product": "Grok",
+    "title": "Sample: clearer source links in answers",
+    "summary": "Sample item for demo mode. Illustrates a Grok product note with a public source link.",
+    "source_url": "https://example.com/demo/grok-source-links"
+  },
+  {
+    "date": "2026-12-19",
+    "product": "Grok Bot",
+    "title": "Sample: daily routine status file",
+    "summary": "Sample item for demo mode. Illustrates a Grok Bot routine writing a last-checked timestamp.",
+    "source_url": "https://example.com/demo/grok-bot-status"
+  },
+  {
+    "date": "2026-12-20",
+    "product": "Grok Build",
+    "title": "Sample: export a static site to GitHub",
+    "summary": "Sample item for demo mode. Illustrates a Grok Build change that publishes plain HTML, CSS and JavaScript.",
+    "source_url": "https://example.com/demo/grok-build-export"
+  },
+  {
+    "date": "2026-12-21",
+    "product": "Grok",
+    "summary": "Sample item for demo mode. Illustrates an update that has a summary and no title.",
+    "source_url": "https://example.com/demo/grok-untitled"
+  },
+  {
+    "date": "2026-12-22",
+    "product": "Grok Bot",
+    "title": "Sample: skip unclear announcements",
+    "summary": "Sample item for demo mode. Illustrates the rule that a Grok Bot routine should skip a source it cannot verify.",
+    "source_url": "https://example.com/demo/grok-bot-skip"
+  },
+  {
+    "date": "2026-12-22",
+    "product": "Grok Build",
+    "title": "Sample: readable timeline on a phone",
+    "summary": "Sample item for demo mode. Illustrates a Grok Build layout change aimed at small screens.",
+    "source_url": "https://example.com/demo/grok-build-mobile"
+  },
+  {
+    "date": "2026-12-23",
+    "product": "Grok Build",
+    "title": "Sample: dark mode follows the system",
+    "summary": "Sample item for demo mode. Illustrates a Grok Build interface that respects prefers-color-scheme.",
+    "source_url": "https://example.com/demo/grok-build-dark-mode"
+  },
+  {
+    "date": "2026-12-23",
+    "product": "Grok",
+    "title": "Sample: changelog grouped by day",
+    "summary": "Sample item for demo mode. Illustrates a Grok update shown on a newest-first daily timeline.",
+    "source_url": "https://example.com/demo/grok-daily-timeline"
+  }
+]
