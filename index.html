@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A daily, source-linked timeline of Grok, Grok Build and Grok Bot product updates, collected by a Grok Bot routine."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)" />
+    <title>Grok Changelog Watch</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to updates</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <div class="brand">
+          <img class="brand-mark" src="favicon.svg" width="40" height="40" alt="" />
+          <div>
+            <p class="eyebrow">Grok for Builders</p>
+            <h1>Grok Changelog Watch</h1>
+          </div>
+        </div>
+        <p class="tagline">
+          A daily, source-linked timeline of what changed in Grok, Grok Build and Grok Bot.
+        </p>
+        <p class="credit-line">
+          Data collected by a <strong>Grok Bot</strong> routine. Site built with
+          <strong>Grok Build</strong>.
+        </p>
+        <p class="status-line" id="status-line">
+          <span class="status-label">Last checked</span>
+          <time id="last-checked" datetime="">Loading…</time>
+        </p>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <p class="demo-banner" id="demo-banner" hidden>
+        Demo mode: these are sample updates for preview, not real product changes.
+        <a href="./">View the live timeline</a>
+      </p>
+
+      <p class="visit-banner" id="visit-banner" hidden role="status"></p>
+
+      <form class="toolbar" id="filters" role="search" action="#" method="get">
+        <div class="search-field">
+          <label for="search">Search titles and summaries</label>
+          <input
+            id="search"
+            name="q"
+            type="search"
+            autocomplete="off"
+            placeholder="Search updates"
+            enterkeyhint="search"
+          />
+        </div>
+
+        <fieldset class="chips">
+          <legend>Filter by product</legend>
+          <div class="chip-row" role="group" aria-label="Filter by product">
+            <button type="button" class="chip" data-product="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-product="Grok Build" aria-pressed="false">
+              Grok Build
+            </button>
+            <button type="button" class="chip" data-product="Grok Bot" aria-pressed="false">
+              Grok Bot
+            </button>
+            <button type="button" class="chip" data-product="Grok" aria-pressed="false">Grok</button>
+          </div>
+        </fieldset>
+      </form>
+
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+
+      <main id="main">
+        <div id="timeline" class="timeline" aria-busy="true"></div>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          Updates are collected by a Grok Bot routine from public sources. This site was built with
+          Grok Build.
+          <a href="https://github.com/lim792/grok-changelog-watch" rel="noopener noreferrer"
+            >View the repository</a
+          >.
+        </p>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
