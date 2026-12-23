@@ -2,9 +2,9 @@
 
 > A daily, source-linked digest of what changed in Grok Build, Grok Bot and Grok, collected by a Grok Bot routine and published as a web app built with Grok Build.
 
-**Status: in progress, building in public.** The repository is set up, but the routine, the data and the web app are not built yet. The sections below describe what is planned, and they will be updated as each part is finished.
+**Status: live, building in public.** The web app is published and the Grok Bot routine runs daily. The sections below will be updated as the project grows.
 
-**Live app:** coming soon
+**Live app:** [lim792.github.io/grok-changelog-watch](https://lim792.github.io/grok-changelog-watch/)
 **Demo video:** coming soon
 
 ## Why
@@ -48,7 +48,7 @@ Follow-up prompts will be added as the build goes on, including any first attemp
 
 ## Try it
 
-- Live app: coming soon
+- Live app: [lim792.github.io/grok-changelog-watch](https://lim792.github.io/grok-changelog-watch/)
 - Running it locally:
   1. Clone this repository and open a terminal in the repository root.
   2. Start a local server, for example `python3 -m http.server 8000`.
