@@ -7,6 +7,8 @@
 **Live app:** [lim792.github.io/grok-changelog-watch](https://lim792.github.io/grok-changelog-watch/)
 **Demo video:** coming soon
 
+The site is a static HTML, CSS and JavaScript page with no build step. It uses the shared light-mode design system in [docs/DESIGN.md](docs/DESIGN.md).
+
 ## Why
 
 Grok ships changes across several products, and the updates are spread over release notes, docs and posts on X. The plan is for this app to put each day's changes on one page, with a link to the source for every item, so a builder can catch up quickly.
