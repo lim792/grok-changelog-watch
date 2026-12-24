@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Grok Changelog Watch">
-  <rect width="40" height="40" rx="10" fill="#111318"/>
-  <path d="M12 12.5h16v2.2H12zm0 6.4h16v2.2H12zm0 6.4h10.5v2.2H12z" fill="#f4f1ea"/>
-  <circle cx="28.2" cy="26.4" r="3.1" fill="#7dd3c7"/>
+  <rect width="40" height="40" rx="10" fill="#18181B"/>
+  <path d="M12 12.5h16v2.2H12zm0 6.4h16v2.2H12zm0 6.4h10.5v2.2H12z" fill="#FFFFFF"/>
+  <circle cx="28.2" cy="26.4" r="3.1" fill="#4F46E5"/>
 </svg>
