@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "date": "2026-12-24",
+    "product": "Grok Build",
+    "title": "Grok Build 2.0.29",
+    "summary": "Grok Build 2.0.29 adds /pin and /unpin so favourite sessions and Projects stay at the top of the sidebar, keeps sidebar search in a pinned footer, lets effort and mode be set together, and makes session listing faster.",
+    "source_url": "https://x.ai/cli/changelogs/2.0.29.external.md"
+  }
+]
